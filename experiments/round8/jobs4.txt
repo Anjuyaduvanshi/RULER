@@ -1,0 +1,11 @@
+ijepac 4 3
+ijepac n4_0 1
+ijepac n4_1 1
+ijepac n4_2 1
+ijepac n4_3 1
+ijepac n4_5 1
+ijepac n4_6 1
+ijepac n4_7 1
+ijepac n4_8 1
+ijepac n4_9 1
+ijepac n4_10 1

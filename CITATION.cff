@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and the dataset paper (arXiv:2605.04262)."
+title: "RULER: A Data-Driven Framework for Remaining Useful Life Prediction of Synthetic Fibre Ropes"
+type: software
+authors:
+  - family-names: Rani
+    given-names: Anju
+    orcid: "https://orcid.org/0000-0002-7856-6165"
+    affiliation: "Department of Energy, Aalborg University"
+  - family-names: Ortiz Arroyo
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0002-1297-3702"
+    affiliation: "Department of Energy, Aalborg University"
+  - family-names: Durdevic
+    given-names: Petar
+    orcid: "https://orcid.org/0000-0003-2701-9257"
+    affiliation: "Department of Energy, Aalborg University"
+repository-code: "https://github.com/Anjuyaduvanshi/RULER"
+license: MIT

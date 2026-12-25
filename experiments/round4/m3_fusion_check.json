@@ -1,0 +1,7 @@
+{
+ "max_weight_deviation_from_0.5": 0.0,
+ "max_token_to_token_difference": 0.0,
+ "max_difference_to_closed_form": 2.086162567138672e-07,
+ "max_change_with_other_images": 0.0,
+ "output_scale": 0.125418558716774
+}

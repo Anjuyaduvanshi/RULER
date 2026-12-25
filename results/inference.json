@@ -1,0 +1,1238 @@
+{
+ "per_rope": [
+  {
+   "rope": "NewRope1",
+   "load_kN": 60,
+   "life": 8320.0,
+   "stage_accuracy": 94.48441247002398,
+   "life_error_rul_head": 4.376183114071835,
+   "life_error_used_head": 3.6879878451994577,
+   "rul_accuracy_rul_head": 95.62381688592816,
+   "rul_accuracy_used_head": 96.08947395721367,
+   "rul_accuracy_combined": 95.85958834863291,
+   "mean_gap": 0.010539672071520555
+  },
+  {
+   "rope": "NewRope2",
+   "load_kN": 60,
+   "life": 8595.0,
+   "stage_accuracy": 98.78048780487805,
+   "life_error_rul_head": 1.4999569056086508,
+   "life_error_used_head": 1.1010489265953964,
+   "rul_accuracy_rul_head": 98.50004309439134,
+   "rul_accuracy_used_head": 98.77559397002439,
+   "rul_accuracy_combined": 98.71839956444711,
+   "mean_gap": 0.0089722230186112
+  },
+  {
+   "rope": "NewRope3",
+   "load_kN": 200,
+   "life": 2340.0,
+   "stage_accuracy": 72.3404255319149,
+   "life_error_rul_head": 16.955427339858957,
+   "life_error_used_head": 16.860099416796125,
+   "rul_accuracy_rul_head": 83.04457266014104,
+   "rul_accuracy_used_head": 83.03421150205344,
+   "rul_accuracy_combined": 83.04027484217349,
+   "mean_gap": 0.007190681983786362
+  },
+  {
+   "rope": "NewRope4",
+   "load_kN": 150,
+   "life": 3970.0,
+   "stage_accuracy": 99.74874371859298,
+   "life_error_rul_head": 0.483268590314494,
+   "life_error_used_head": 0.7555844652681853,
+   "rul_accuracy_rul_head": 99.5167314096855,
+   "rul_accuracy_used_head": 99.25404782376302,
+   "rul_accuracy_combined": 99.40103677658865,
+   "mean_gap": 0.0053937892037419655
+  },
+  {
+   "rope": "NewRope5",
+   "load_kN": 150,
+   "life": 3940.0,
+   "stage_accuracy": 97.46835443037975,
+   "life_error_rul_head": 1.6192991347120482,
+   "life_error_used_head": 2.0171494876836165,
+   "rul_accuracy_rul_head": 98.38070086528795,
+   "rul_accuracy_used_head": 98.02337170499344,
+   "rul_accuracy_combined": 98.20489873917533,
+   "mean_gap": 0.0066448086247054925
+  },
+  {
+   "rope": "NewRope6",
+   "load_kN": 200,
+   "life": 1890.0,
+   "stage_accuracy": 66.3157894736842,
+   "life_error_rul_head": 23.96405770045921,
+   "life_error_used_head": 23.984404436804958,
+   "rul_accuracy_rul_head": 76.03594229954079,
+   "rul_accuracy_used_head": 76.05590549292963,
+   "rul_accuracy_combined": 76.04987675778511,
+   "mean_gap": 0.009188518218912351
+  },
+  {
+   "rope": "NewRope7",
+   "load_kN": 60,
+   "life": 9260.0,
+   "stage_accuracy": 87.48651564185545,
+   "life_error_rul_head": 7.990491481686723,
+   "life_error_used_head": 8.163890309193118,
+   "rul_accuracy_rul_head": 92.00950851831328,
+   "rul_accuracy_used_head": 91.78710121132902,
+   "rul_accuracy_combined": 91.89823290058375,
+   "mean_gap": 0.007342695685447506
+  },
+  {
+   "rope": "NewRope8",
+   "load_kN": 250,
+   "life": 770.0,
+   "stage_accuracy": 73.07692307692307,
+   "life_error_rul_head": 15.880860551074266,
+   "life_error_used_head": 19.419636461223117,
+   "rul_accuracy_rul_head": 84.11913944892574,
+   "rul_accuracy_used_head": 81.2556827863725,
+   "rul_accuracy_combined": 82.72829652978793,
+   "mean_gap": 0.03741135191193187
+  },
+  {
+   "rope": "NewRope9",
+   "load_kN": 150,
+   "life": 4030.0,
+   "stage_accuracy": 98.01980198019803,
+   "life_error_rul_head": 1.568625301747408,
+   "life_error_used_head": 1.3831403797355502,
+   "rul_accuracy_rul_head": 98.4313746982526,
+   "rul_accuracy_used_head": 98.56954961648196,
+   "rul_accuracy_combined": 98.5468233567791,
+   "mean_gap": 0.00555157180757098
+  },
+  {
+   "rope": "NewRope10",
+   "load_kN": 280,
+   "life": 800.0,
+   "stage_accuracy": 95.06172839506173,
+   "life_error_rul_head": 6.666429914768858,
+   "life_error_used_head": 3.6660001418370363,
+   "rul_accuracy_rul_head": 93.33357008523114,
+   "rul_accuracy_used_head": 95.69319323934818,
+   "rul_accuracy_combined": 95.40228640234793,
+   "mean_gap": 0.05535874000671375
+  },
+  {
+   "rope": "NewRope11",
+   "load_kN": 220,
+   "life": 1570.0,
+   "stage_accuracy": 87.9746835443038,
+   "life_error_rul_head": 6.340291210971577,
+   "life_error_used_head": 6.173265410070913,
+   "rul_accuracy_rul_head": 93.65970878902843,
+   "rul_accuracy_used_head": 94.0408573566897,
+   "rul_accuracy_combined": 93.970388979248,
+   "mean_gap": 0.015897479960998575
+  }
+ ],
+ "mean": {
+  "stage_accuracy": 88.25071509707419,
+  "life_error_rul_head": 7.940444658661274,
+  "life_error_used_head": 7.928382480037043,
+  "rul_accuracy_rul_head": 92.05955534133872,
+  "rul_accuracy_used_head": 92.05263533283626,
+  "rul_accuracy_combined": 92.16546392704994,
+  "mean_gap": 0.015408321135812782
+ },
+ "stage_confusion": [
+  [
+   924,
+   43,
+   0,
+   0
+  ],
+  [
+   17,
+   686,
+   66,
+   0
+  ],
+  [
+   0,
+   38,
+   1003,
+   111
+  ],
+  [
+   0,
+   0,
+   63,
+   906
+  ]
+ ],
+ "stages": [
+  "healthy",
+  "early wear",
+  "advanced",
+  "critical"
+ ],
+ "tests": {
+  "used_head": {
+   "better_on": 1,
+   "worse_on": 1,
+   "p": 0.7001953125
+  },
+  "combined": {
+   "better_on": 1,
+   "worse_on": 1,
+   "p": 0.51953125
+  }
+ },
+ "agreement": {
+  "spearman_inspections": 0.1309490415362788,
+  "p_inspections": 2.120027376916122e-15,
+  "spearman_ropes": 0.48181818181818187,
+  "p_ropes": 0.13343383825682875
+ },
+ "snapshot": [
+  {
+   "rope": 0,
+   "load": 60,
+   "c": 4160.0,
+   "r_hat": 4432.180363384822,
+   "rem": 4160.0,
+   "f_hat": 0.48294350504875183,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 1,
+   "load": 60,
+   "c": 4290.0,
+   "r_hat": 4151.325258059653,
+   "rem": 4305.0,
+   "f_hat": 0.5039898753166199,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 2,
+   "load": 200,
+   "c": 1170.0,
+   "r_hat": 721.0629419555703,
+   "rem": 1170.0,
+   "f_hat": 0.6197460293769836,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 3,
+   "load": 150,
+   "c": 1980.0,
+   "r_hat": 1978.3206085967097,
+   "rem": 1990.0,
+   "f_hat": 0.5001538395881653,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 4,
+   "load": 150,
+   "c": 1970.0,
+   "r_hat": 2035.1827059865532,
+   "rem": 1970.0,
+   "f_hat": 0.48951733112335205,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 5,
+   "load": 200,
+   "c": 940.0,
+   "r_hat": 1406.6382770038217,
+   "rem": 950.0,
+   "f_hat": 0.40010061860084534,
+   "stage_hat": 1,
+   "stage_true": 2
+  },
+  {
+   "rope": 6,
+   "load": 60,
+   "c": 4630.0,
+   "r_hat": 3826.5455154967003,
+   "rem": 4630.0,
+   "f_hat": 0.5484703183174133,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 7,
+   "load": 250,
+   "c": 390.0,
+   "r_hat": 507.184705255819,
+   "rem": 380.0,
+   "f_hat": 0.42651891708374023,
+   "stage_hat": 1,
+   "stage_true": 2
+  },
+  {
+   "rope": 8,
+   "load": 150,
+   "c": 2020.0,
+   "r_hat": 1953.8751486921456,
+   "rem": 2010.0,
+   "f_hat": 0.5053854584693909,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 9,
+   "load": 280,
+   "c": 400.0,
+   "r_hat": 368.4621649360035,
+   "rem": 400.0,
+   "f_hat": 0.5166659355163574,
+   "stage_hat": 2,
+   "stage_true": 2
+  },
+  {
+   "rope": 10,
+   "load": 220,
+   "c": 780.0,
+   "r_hat": 638.3332610592449,
+   "rem": 790.0,
+   "f_hat": 0.5435436367988586,
+   "stage_hat": 2,
+   "stage_true": 2
+  }
+ ],
+ "retirement": {
+  "0.90": [
+   {
+    "rope": 0,
+    "retired_at_used": 0.9399038461538461,
+    "unused_cycles": 500.0,
+    "failed_first": false
+   },
+   {
+    "rope": 1,
+    "retired_at_used": 0.893542757417103,
+    "unused_cycles": 915.0,
+    "failed_first": false
+   },
+   {
+    "rope": 2,
+    "retired_at_used": 0.7264957264957265,
+    "unused_cycles": 640.0,
+    "failed_first": false
+   },
+   {
+    "rope": 3,
+    "retired_at_used": 0.8942065491183879,
+    "unused_cycles": 420.0,
+    "failed_first": false
+   },
+   {
+    "rope": 4,
+    "retired_at_used": 0.9086294416243654,
+    "unused_cycles": 360.0,
+    "failed_first": false
+   },
+   {
+    "rope": 5,
+    "retired_at_used": 1.0,
+    "unused_cycles": 0.0,
+    "failed_first": true
+   },
+   {
+    "rope": 6,
+    "retired_at_used": 0.8185745140388769,
+    "unused_cycles": 1680.0,
+    "failed_first": false
+   },
+   {
+    "rope": 7,
+    "retired_at_used": 1.0,
+    "unused_cycles": 0.0,
+    "failed_first": true
+   },
+   {
+    "rope": 8,
+    "retired_at_used": 0.8858560794044665,
+    "unused_cycles": 460.0,
+    "failed_first": false
+   },
+   {
+    "rope": 9,
+    "retired_at_used": 0.8875,
+    "unused_cycles": 90.0,
+    "failed_first": false
+   },
+   {
+    "rope": 10,
+    "retired_at_used": 0.8789808917197452,
+    "unused_cycles": 190.0,
+    "failed_first": false
+   }
+  ],
+  "0.75": [
+   {
+    "rope": 0,
+    "retired_at_used": 0.78125,
+    "unused_cycles": 1820.0,
+    "failed_first": false
+   },
+   {
+    "rope": 1,
+    "retired_at_used": 0.7452006980802792,
+    "unused_cycles": 2190.0,
+    "failed_first": false
+   },
+   {
+    "rope": 2,
+    "retired_at_used": 0.6111111111111112,
+    "unused_cycles": 910.0,
+    "failed_first": false
+   },
+   {
+    "rope": 3,
+    "retired_at_used": 0.7506297229219143,
+    "unused_cycles": 990.0,
+    "failed_first": false
+   },
+   {
+    "rope": 4,
+    "retired_at_used": 0.7639593908629442,
+    "unused_cycles": 930.0,
+    "failed_first": false
+   },
+   {
+    "rope": 5,
+    "retired_at_used": 0.9312169312169312,
+    "unused_cycles": 130.0,
+    "failed_first": false
+   },
+   {
+    "rope": 6,
+    "retired_at_used": 0.6889848812095032,
+    "unused_cycles": 2880.0,
+    "failed_first": false
+   },
+   {
+    "rope": 7,
+    "retired_at_used": 0.8961038961038961,
+    "unused_cycles": 80.0,
+    "failed_first": false
+   },
+   {
+    "rope": 8,
+    "retired_at_used": 0.7419354838709677,
+    "unused_cycles": 1040.0,
+    "failed_first": false
+   },
+   {
+    "rope": 9,
+    "retired_at_used": 0.7125,
+    "unused_cycles": 230.0,
+    "failed_first": false
+   },
+   {
+    "rope": 10,
+    "retired_at_used": 0.6815286624203821,
+    "unused_cycles": 500.0,
+    "failed_first": false
+   }
+  ]
+ },
+ "test_images": [
+  {
+   "rope": 0,
+   "load": 60,
+   "life": 8320.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope1_10.jpg",
+     "c": 840.0,
+     "r_hat": 8059.3546001588065,
+     "rem": 7480.0,
+     "f_hat": 0.09681099653244019,
+     "f_true": 0.10096153846153846,
+     "life_hat": 8899.354600158807,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope1_30.jpg",
+     "c": 2500.0,
+     "r_hat": 6201.276851120143,
+     "rem": 5820.0,
+     "f_hat": 0.2917247414588928,
+     "f_true": 0.3004807692307692,
+     "life_hat": 8701.276851120143,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope1_50.jpg",
+     "c": 4160.0,
+     "r_hat": 4432.180363384822,
+     "rem": 4160.0,
+     "f_hat": 0.48294350504875183,
+     "f_true": 0.5,
+     "life_hat": 8592.180363384821,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope1_70.jpg",
+     "c": 5820.0,
+     "r_hat": 2754.659266429719,
+     "rem": 2500.0,
+     "f_hat": 0.6764143109321594,
+     "f_true": 0.6995192307692307,
+     "life_hat": 8574.659266429719,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope1_90.jpg",
+     "c": 7480.0,
+     "r_hat": 1122.2714506107986,
+     "rem": 840.0,
+     "f_hat": 0.8628453612327576,
+     "f_true": 0.8990384615384616,
+     "life_hat": 8602.271450610799,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 1,
+   "load": 60,
+   "life": 8595.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope2_10.jpg",
+     "c": 855.0,
+     "r_hat": 7951.633354289811,
+     "rem": 7740.0,
+     "f_hat": 0.09788155555725098,
+     "f_true": 0.09947643979057591,
+     "life_hat": 8806.63335428981,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope2_30.jpg",
+     "c": 2580.0,
+     "r_hat": 5966.237355663981,
+     "rem": 6015.0,
+     "f_hat": 0.30362606048583984,
+     "f_true": 0.30017452006980805,
+     "life_hat": 8546.237355663981,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope2_50.jpg",
+     "c": 4290.0,
+     "r_hat": 4151.325258059653,
+     "rem": 4305.0,
+     "f_hat": 0.5039898753166199,
+     "f_true": 0.49912739965095987,
+     "life_hat": 8441.325258059653,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope2_70.jpg",
+     "c": 6015.0,
+     "r_hat": 2486.2050528632662,
+     "rem": 2580.0,
+     "f_hat": 0.7035479545593262,
+     "f_true": 0.699825479930192,
+     "life_hat": 8501.205052863266,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope2_90.jpg",
+     "c": 7740.0,
+     "r_hat": 783.3302805299791,
+     "rem": 855.0,
+     "f_hat": 0.9076278805732727,
+     "f_true": 0.900523560209424,
+     "life_hat": 8523.330280529979,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 2,
+   "load": 200,
+   "life": 2340.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope3_10.jpg",
+     "c": 230.0,
+     "r_hat": 1655.0230018479087,
+     "rem": 2110.0,
+     "f_hat": 0.12147190421819687,
+     "f_true": 0.09829059829059829,
+     "life_hat": 1885.0230018479087,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope3_30.jpg",
+     "c": 700.0,
+     "r_hat": 1182.0498048919067,
+     "rem": 1640.0,
+     "f_hat": 0.36888065934181213,
+     "f_true": 0.29914529914529914,
+     "life_hat": 1882.0498048919067,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope3_50.jpg",
+     "c": 1170.0,
+     "r_hat": 721.0629419555703,
+     "rem": 1170.0,
+     "f_hat": 0.6197460293769836,
+     "f_true": 0.5,
+     "life_hat": 1891.0629419555703,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope3_70.jpg",
+     "c": 1640.0,
+     "r_hat": 235.40470249849642,
+     "rem": 700.0,
+     "f_hat": 0.8716678619384766,
+     "f_true": 0.7008547008547008,
+     "life_hat": 1875.4047024984964,
+     "stage_hat": 3,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope3_90.jpg",
+     "c": 2110.0,
+     "r_hat": 47.9047465539436,
+     "rem": 230.0,
+     "f_hat": 0.9901952147483826,
+     "f_true": 0.9017094017094017,
+     "life_hat": 2157.904746553944,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 3,
+   "load": 150,
+   "life": 3970.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope4_10.jpg",
+     "c": 400.0,
+     "r_hat": 3589.0166963421093,
+     "rem": 3570.0,
+     "f_hat": 0.09886715561151505,
+     "f_true": 0.10075566750629723,
+     "life_hat": 3989.0166963421093,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope4_30.jpg",
+     "c": 1190.0,
+     "r_hat": 2763.395422042109,
+     "rem": 2780.0,
+     "f_hat": 0.3020852506160736,
+     "f_true": 0.29974811083123426,
+     "life_hat": 3953.395422042109,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope4_50.jpg",
+     "c": 1980.0,
+     "r_hat": 1978.3206085967097,
+     "rem": 1990.0,
+     "f_hat": 0.5001538395881653,
+     "f_true": 0.4987405541561713,
+     "life_hat": 3958.3206085967095,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope4_70.jpg",
+     "c": 2780.0,
+     "r_hat": 1191.2819596043205,
+     "rem": 1190.0,
+     "f_hat": 0.6993189454078674,
+     "f_true": 0.7002518891687658,
+     "life_hat": 3971.2819596043205,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope4_90.jpg",
+     "c": 3570.0,
+     "r_hat": 391.4919627236037,
+     "rem": 400.0,
+     "f_hat": 0.9048376083374023,
+     "f_true": 0.8992443324937027,
+     "life_hat": 3961.4919627236036,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 4,
+   "load": 150,
+   "life": 3940.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope5_10.jpg",
+     "c": 390.0,
+     "r_hat": 3612.394230564049,
+     "rem": 3550.0,
+     "f_hat": 0.0944669246673584,
+     "f_true": 0.09898477157360407,
+     "life_hat": 4002.394230564049,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope5_30.jpg",
+     "c": 1180.0,
+     "r_hat": 2816.3218205038065,
+     "rem": 2760.0,
+     "f_hat": 0.2950070798397064,
+     "f_true": 0.29949238578680204,
+     "life_hat": 3996.3218205038065,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope5_50.jpg",
+     "c": 1970.0,
+     "r_hat": 2035.1827059865532,
+     "rem": 1970.0,
+     "f_hat": 0.48951733112335205,
+     "f_true": 0.5,
+     "life_hat": 4005.182705986553,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope5_70.jpg",
+     "c": 2760.0,
+     "r_hat": 1257.3601186321528,
+     "rem": 1180.0,
+     "f_hat": 0.6880381107330322,
+     "f_true": 0.700507614213198,
+     "life_hat": 4017.360118632153,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope5_90.jpg",
+     "c": 3550.0,
+     "r_hat": 429.52660281979047,
+     "rem": 390.0,
+     "f_hat": 0.8951101303100586,
+     "f_true": 0.9010152284263959,
+     "life_hat": 3979.5266028197902,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 5,
+   "load": 200,
+   "life": 1890.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope6_10.jpg",
+     "c": 190.0,
+     "r_hat": 2148.6194641986385,
+     "rem": 1700.0,
+     "f_hat": 0.07727649062871933,
+     "f_true": 0.10052910052910052,
+     "life_hat": 2338.6194641986385,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope6_30.jpg",
+     "c": 570.0,
+     "r_hat": 1771.8527462348275,
+     "rem": 1320.0,
+     "f_hat": 0.2461778074502945,
+     "f_true": 0.30158730158730157,
+     "life_hat": 2341.8527462348275,
+     "stage_hat": 0,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope6_50.jpg",
+     "c": 940.0,
+     "r_hat": 1406.6382770038217,
+     "rem": 950.0,
+     "f_hat": 0.40010061860084534,
+     "f_true": 0.4973544973544973,
+     "life_hat": 2346.6382770038217,
+     "stage_hat": 1,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope6_70.jpg",
+     "c": 1320.0,
+     "r_hat": 1016.9597988679469,
+     "rem": 570.0,
+     "f_hat": 0.5647669434547424,
+     "f_true": 0.6984126984126984,
+     "life_hat": 2336.959798867947,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope6_90.jpg",
+     "c": 1700.0,
+     "r_hat": 659.838058919495,
+     "rem": 190.0,
+     "f_hat": 0.7292315363883972,
+     "f_true": 0.8994708994708994,
+     "life_hat": 2359.838058919495,
+     "stage_hat": 2,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 6,
+   "load": 60,
+   "life": 9260.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope7_10.jpg",
+     "c": 930.0,
+     "r_hat": 7559.9331431375795,
+     "rem": 8330.0,
+     "f_hat": 0.10956289619207382,
+     "f_true": 0.10043196544276457,
+     "life_hat": 8489.93314313758,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope7_30.jpg",
+     "c": 2780.0,
+     "r_hat": 5664.567375531825,
+     "rem": 6480.0,
+     "f_hat": 0.33113712072372437,
+     "f_true": 0.3002159827213823,
+     "life_hat": 8444.567375531824,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope7_50.jpg",
+     "c": 4630.0,
+     "r_hat": 3826.5455154967003,
+     "rem": 4630.0,
+     "f_hat": 0.5484703183174133,
+     "f_true": 0.5,
+     "life_hat": 8456.5455154967,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope7_70.jpg",
+     "c": 6480.0,
+     "r_hat": 1998.027684285287,
+     "rem": 2780.0,
+     "f_hat": 0.7625078558921814,
+     "f_true": 0.6997840172786177,
+     "life_hat": 8478.027684285287,
+     "stage_hat": 3,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope7_90.jpg",
+     "c": 8330.0,
+     "r_hat": 381.0760158302595,
+     "rem": 930.0,
+     "f_hat": 0.9635341167449951,
+     "f_true": 0.8995680345572354,
+     "life_hat": 8711.07601583026,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 7,
+   "load": 250,
+   "life": 770.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope8_10.jpg",
+     "c": 80.0,
+     "r_hat": 742.4478045604192,
+     "rem": 690.0,
+     "f_hat": 0.08320359140634537,
+     "f_true": 0.1038961038961039,
+     "life_hat": 822.4478045604192,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope8_30.jpg",
+     "c": 230.0,
+     "r_hat": 641.5012406313086,
+     "rem": 540.0,
+     "f_hat": 0.2535267472267151,
+     "f_true": 0.2987012987012987,
+     "life_hat": 871.5012406313086,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope8_50.jpg",
+     "c": 390.0,
+     "r_hat": 507.184705255819,
+     "rem": 380.0,
+     "f_hat": 0.42651891708374023,
+     "f_true": 0.5064935064935064,
+     "life_hat": 897.1847052558189,
+     "stage_hat": 1,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope8_70.jpg",
+     "c": 540.0,
+     "r_hat": 375.69939398546705,
+     "rem": 230.0,
+     "f_hat": 0.584437370300293,
+     "f_true": 0.7012987012987013,
+     "life_hat": 915.699393985467,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope8_90.jpg",
+     "c": 690.0,
+     "r_hat": 242.28732323231037,
+     "rem": 80.0,
+     "f_hat": 0.7558844685554504,
+     "f_true": 0.8961038961038961,
+     "life_hat": 932.2873232323104,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 8,
+   "load": 150,
+   "life": 4030.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope9_10.jpg",
+     "c": 400.0,
+     "r_hat": 3573.015818722565,
+     "rem": 3630.0,
+     "f_hat": 0.09990087896585464,
+     "f_true": 0.09925558312655088,
+     "life_hat": 3973.015818722565,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope9_30.jpg",
+     "c": 1210.0,
+     "r_hat": 2744.508954828344,
+     "rem": 2820.0,
+     "f_hat": 0.3046512007713318,
+     "f_true": 0.3002481389578164,
+     "life_hat": 3954.508954828344,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope9_50.jpg",
+     "c": 2020.0,
+     "r_hat": 1953.8751486921456,
+     "rem": 2010.0,
+     "f_hat": 0.5053854584693909,
+     "f_true": 0.5012406947890818,
+     "life_hat": 3973.8751486921456,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope9_70.jpg",
+     "c": 2820.0,
+     "r_hat": 1166.7746915181185,
+     "rem": 1210.0,
+     "f_hat": 0.7064797878265381,
+     "f_true": 0.6997518610421837,
+     "life_hat": 3986.7746915181187,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope9_90.jpg",
+     "c": 3630.0,
+     "r_hat": 355.8666745143671,
+     "rem": 400.0,
+     "f_hat": 0.915699303150177,
+     "f_true": 0.9007444168734491,
+     "life_hat": 3985.8666745143673,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 9,
+   "load": 280,
+   "life": 800.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope10_10.jpg",
+     "c": 80.0,
+     "r_hat": 642.570742995661,
+     "rem": 720.0,
+     "f_hat": 0.10083255916833878,
+     "f_true": 0.1,
+     "life_hat": 722.570742995661,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope10_30.jpg",
+     "c": 240.0,
+     "r_hat": 508.08257114234186,
+     "rem": 560.0,
+     "f_hat": 0.315401554107666,
+     "f_true": 0.3,
+     "life_hat": 748.0825711423419,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope10_50.jpg",
+     "c": 400.0,
+     "r_hat": 368.4621649360035,
+     "rem": 400.0,
+     "f_hat": 0.5166659355163574,
+     "f_true": 0.5,
+     "life_hat": 768.4621649360035,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope10_70.jpg",
+     "c": 560.0,
+     "r_hat": 256.46695953447016,
+     "rem": 240.0,
+     "f_hat": 0.7364218235015869,
+     "f_true": 0.7,
+     "life_hat": 816.4669595344701,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope10_90.jpg",
+     "c": 720.0,
+     "r_hat": 162.52825959401991,
+     "rem": 80.0,
+     "f_hat": 0.9121147990226746,
+     "f_true": 0.9,
+     "life_hat": 882.5282595940199,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  },
+  {
+   "rope": 10,
+   "load": 220,
+   "life": 1570.0,
+   "shots": [
+    {
+     "at": 0.1,
+     "photo": "rope11_10.jpg",
+     "c": 160.0,
+     "r_hat": 1463.0130596248318,
+     "rem": 1410.0,
+     "f_hat": 0.10412422567605972,
+     "f_true": 0.10191082802547771,
+     "life_hat": 1623.0130596248318,
+     "stage_hat": 0,
+     "stage_true": 0
+    },
+    {
+     "at": 0.3,
+     "photo": "rope11_30.jpg",
+     "c": 470.0,
+     "r_hat": 988.0611622024644,
+     "rem": 1100.0,
+     "f_hat": 0.3200452923774719,
+     "f_true": 0.29936305732484075,
+     "life_hat": 1458.0611622024644,
+     "stage_hat": 1,
+     "stage_true": 1
+    },
+    {
+     "at": 0.5,
+     "photo": "rope11_50.jpg",
+     "c": 780.0,
+     "r_hat": 638.3332610592449,
+     "rem": 790.0,
+     "f_hat": 0.5435436367988586,
+     "f_true": 0.4968152866242038,
+     "life_hat": 1418.333261059245,
+     "stage_hat": 2,
+     "stage_true": 2
+    },
+    {
+     "at": 0.7,
+     "photo": "rope11_70.jpg",
+     "c": 1100.0,
+     "r_hat": 315.1096700542613,
+     "rem": 470.0,
+     "f_hat": 0.7696812748908997,
+     "f_true": 0.7006369426751592,
+     "life_hat": 1415.1096700542612,
+     "stage_hat": 3,
+     "stage_true": 2
+    },
+    {
+     "at": 0.9,
+     "photo": "rope11_90.jpg",
+     "c": 1410.0,
+     "r_hat": 121.60608438879747,
+     "rem": 160.0,
+     "f_hat": 0.9123265147209167,
+     "f_true": 0.8980891719745223,
+     "life_hat": 1531.6060843887974,
+     "stage_hat": 3,
+     "stage_true": 3
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rope": 1,
+   "load": 60,
+   "c": 6015.0,
+   "r_hat": 2486.2050528632662,
+   "rem": 2580.0,
+   "f_hat": 0.7035479545593262,
+   "f_true": 0.699825479930192,
+   "stage_hat": 2,
+   "stage_true": 2,
+   "life_hat": 8501.205052863266,
+   "life": 8595.0
+  },
+  {
+   "rope": 4,
+   "load": 150,
+   "c": 2760.0,
+   "r_hat": 1257.3601186321528,
+   "rem": 1180.0,
+   "f_hat": 0.6880381107330322,
+   "f_true": 0.700507614213198,
+   "stage_hat": 2,
+   "stage_true": 2,
+   "life_hat": 4017.360118632153,
+   "life": 3940.0
+  },
+  {
+   "rope": 9,
+   "load": 280,
+   "c": 560.0,
+   "r_hat": 256.46695953447016,
+   "rem": 240.0,
+   "f_hat": 0.7364218235015869,
+   "f_true": 0.7,
+   "stage_hat": 2,
+   "stage_true": 2,
+   "life_hat": 816.4669595344701,
+   "life": 800.0
+  },
+  {
+   "rope": 5,
+   "load": 200,
+   "c": 1320.0,
+   "r_hat": 1016.9597988679469,
+   "rem": 570.0,
+   "f_hat": 0.5647669434547424,
+   "f_true": 0.6984126984126984,
+   "stage_hat": 2,
+   "stage_true": 2,
+   "life_hat": 2336.959798867947,
+   "life": 1890.0
+  }
+ ]
+}

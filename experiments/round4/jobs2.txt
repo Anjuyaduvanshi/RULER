@@ -1,0 +1,11 @@
+maxpool 0
+maxpool 1
+maxpool 2
+maxpool 3
+maxpool 4
+maxpool 5
+maxpool 6
+maxpool 7
+maxpool 8
+maxpool 9
+maxpool 10

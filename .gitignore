@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/RopeDataset
+data/prepared/
+experiments/*/cache/
+experiments/*/logs/
+logs/
